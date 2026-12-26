@@ -1,48 +1,41 @@
-# 📘 Google-X-Unity Training Program Materials
+# Google x Unity Training Program Materials
 
-Welcome to the **Google Play x Unity Training Program Materials** repository!  
-This repository hosts a curated collection of **Unity training resources, e-books, guides, and reference material** provided as part of the Google Play + Unity developer training program.
+> A collection of Unity e-books, guides and case studies from the Google Play x Unity training program.
 
-These materials are designed for learners and aspiring game developers to **enhance Unity skills**, understand best practices, and accelerate project development.
+## What's inside
 
----
+| Topic | Examples |
+| --- | --- |
+| Architecture and code | Design patterns and SOLID, C# style guides, ScriptableObjects |
+| Performance | Profiling, plus mobile, XR, web, console and PC optimisation |
+| Graphics | URP and HDRP guides, lighting, shaders, visual effects |
+| Art and animation | 2D art, animation, technical artist guides |
+| Game and UI design | Game designer playbook, level design, UI Toolkit |
+| Advanced systems | DOTS, multiplayer networking, virtual and mixed reality |
+| Workflow | Version control, DevOps, productivity tips |
+| Case studies | Slime Rancher, Lost in Random, Desperados III, Crying Suns and others |
 
-## 📂 Repository Contents
+## Where to start
 
-The repository includes the following categories of learning materials:
+- New to Unity: `unity-game-dev-field-guide.pdf`
+- Improving your code: `Unity_e-book_Level_up_your_code_with_Game_Programming_Patterns.pdf`
+- Speeding up a mobile game: `Unity_Optimize_Your_Mobile_Game_Performance_2022LTS.pdf`
 
-### ✨ Unity Guides & eBooks
+Several guides appear in more than one edition. Choose the one that matches your Unity version.
 
-A variety of PDF resources covering Unity topics such as:
+## Download
 
-- 2D and 3D game art, animation, and lighting  
-- Project organization and version control  
-- Mixed Reality and Virtual Reality experiences  
-- Code style and software architecture  
-- Optimization and performance  
-- Universal Render Pipeline (URP)  
-- Multiplayer networking basics  
-- C# best practices for Unity  
+```bash
+git clone --depth 1 https://github.com/DURKESH-KUMAR/Google-X-Unity-Training-Program-Materials.git
+cd Google-X-Unity-Training-Program-Materials
+```
 
-... and many more foundational to advanced topics.
+The repository is large (about 0.7 GB), so `--depth 1` skips the older history.
 
-Each PDF focuses on actionable insights and Unity workflows that align with real world development.  
+## Copyright
 
----
+The documents belong to Unity Technologies and their respective authors, and are collected here for learning.
 
-## 🚀 Who Is This For
+## Author
 
-This repository is ideal for:
-
-- 📍 Beginners looking to **learn Unity fundamentals**
-- 🎮 Game developers seeking **best practices and advanced workflows**
-- 🧠 Students enrolled in the **Google Play x Unity Game Developer Training Program**  
-  (a special program designed to boost skills in real-time 3D content creation and game development) :contentReference[oaicite:0]{index=0}
-- 📚 Developers who want **reference resources for career growth**
-
----
-
-## 📖 Structure & File Highlights
-
-Here’s a snapshot of some key files:
-
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
